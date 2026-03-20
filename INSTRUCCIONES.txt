@@ -1,0 +1,29 @@
+# Gemini Runner - Instrucciones de Ejecución
+
+Este proyecto está configurado para correr tanto en el navegador como una aplicación de escritorio (.exe).
+
+## 1. Ejecutar en el Navegador (Local)
+Si tienes Node.js instalado:
+
+### En Windows:
+1. Haz doble clic en `ejecutar_juego.bat`.
+
+### En Linux:
+1. Abre una terminal en esta carpeta.
+2. Ejecuta: `chmod +x ejecutar_juego.sh`
+3. Ejecuta: `./ejecutar_juego.sh`
+
+*El juego se abrirá automáticamente en tu navegador.*
+
+## 2. Crear el archivo .exe (Windows)
+Para generar un ejecutable portable:
+1. Ejecuta: `npm run dist`
+2. Busca el archivo `.exe` en la carpeta recién creada: `dist-electron/`
+
+## 3. Configuración de IA
+Para que las funciones de Gemini funcionen localmente:
+1. Crea un archivo llamado `.env` en la raíz del proyecto.
+2. Agrega tu clave de API: `GEMINI_API_KEY=tu_clave_aqui`
+
+---
+¡Disfruta del juego!
